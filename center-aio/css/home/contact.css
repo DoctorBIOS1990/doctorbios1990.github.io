@@ -1,6 +1,16 @@
 .formulario-bg {
   padding-top: 100px;
 }
+.form-contenido {
+  max-width: 600px;
+}
+.form input {
+  color: var(--cor-10);
+}
+.form .col-2 {
+  grid-column: span 2;
+  padding: 10px 0 ;
+}
 .form-container-text {
   display: grid;
   justify-content: center;
@@ -12,9 +22,6 @@
   max-width: 700px;
 }
 .form {
-  /*display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;*/
   margin-top: 20px;
 }
 .form-container-text p{
@@ -27,8 +34,8 @@
   margin-bottom: 25px;
   text-align: center;
 }
-.form input {
-  color: var(--cor-10);
+.form input, .form select {
+  color: var(--cor-6);
 }
 .form label{
   display: block;
@@ -43,6 +50,7 @@
 }
 .form input[type="text"],
 .form input[type="email"],
+.form input[type="tel"],
 .form textarea,
 .form select {
   font:
@@ -57,6 +65,7 @@
 }
 .form input[type="text"]:focus,
 .form input[type="email"]:focus,
+.form select:focus,
 .form textarea:focus,
 .form select:focus {
   outline: none;
@@ -65,16 +74,19 @@
   background: linear-gradient(190deg, #242930, var(--color-secondary-software));
   box-shadow: 0 0 10px var(--color-primary-software);
 }
-.form input,
-.form textarea{
-  margin-top: 5px;
+.form select option{
+    background: var(--color-primary-software);
+    color: var(--cor-10);
 }
+.form input, .form select{margin-top: 5px;}
 textarea{
   max-height: 220px;
   width: 100%;
   height: 200px;
   resize: none;
   color: var(--cor-10);
+  position: relative;
+  z-index: 1;
 }
 .submit{
   display: flex;
@@ -96,11 +108,10 @@ textarea{
   background: var(--color-secondary-software);
   cursor: pointer;
 }
-.name-email-container{
-  display: grid; 
-  grid-template-columns: repeat(2,1fr); 
-  gap:30px; 
-  width: 100%;
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
 }
 .contact__message{
     display: flex;
@@ -109,17 +120,17 @@ textarea{
 }
 .contact__message button{
     position: absolute;
-    right: 5px;
+    right: 9px;
     background: transparent;
     font-weight: bold;
-    border: none;
+    border:black dashed 2px;
 }
 .contact__message button:hover{
     cursor: pointer;
-    border: black dashed 2px;
+    border: black solid 2px;
 }
-[data-fs-active]{
-  margin: 0;
+[data-fs-active] {
+    border-radius: 0 !important;
 }
 [data-fs-error] {
     border-left: 4px solid #dc3545 !important
@@ -143,9 +154,53 @@ textarea{
 [data-fs-error], [data-fs-success] {
     display: none;
 }
+#progressbar{ margin-top:5px}
+.status.active{
+  color: var(--card-cima-bg);
+  background: #ccc;
+  border-left: 4px solid #aaa;
+  padding: 12px;
+  font-size: 14px;
+}
 /*=======================================================================================
                                       MARK: RESPONSIB
 =======================================================================================*/
+@media (max-width: 1042px) {
+  .form-contenido h2 {
+    font-size: 2.8rem ;
+  }
+}
+@media (max-width: 1000px) {
+  .form-contenido {
+    max-width: -webkit-fill-available;
+  }
+  .form-contenido p,.form-contenido h2 {
+    text-align: center;
+  }
+  .form-contenido h2 {
+    font-size: 3.8rem ;
+  }
+}
+@media (width < 922px) {
+  .form-contenido h2 {
+    font-size: 2.6rem ;
+  } 
+}
+@media (width < 873px) {
+  .form-contenido h2 {
+    font-size: 2.3rem ;
+  }
+}
+@media (width < 822px) {
+  .form-contenido h2 {
+    font-size: 2.2rem ;
+  }
+}
+@media (width < 809px) {
+  .form-contenido h2 {
+    font-size: 2.1rem ;
+  }
+}
 @media (max-width: 800px) {
   .contacto-formulario {
     grid-template-columns: 1fr;
@@ -156,5 +211,50 @@ textarea{
   }
   .form .col-2 {
     grid-column: 1;
+  }
+}
+@media (width < 624px) {
+  .form-contenido h2 {
+    font-size: 3rem ;
+  }
+}
+@media (width < 586px) {
+  .form-row {
+    grid-template-columns: 1fr ;
+  }
+}
+@media (width < 504px) {
+  .form-contenido h2 {
+    font-size: 2.9rem ;
+  }
+}
+@media (width < 489px) {
+  .form-contenido h2 {
+    font-size: 2.8rem ;
+  }
+}
+@media (width < 474px) {
+  .form-contenido h2 {
+    font-size: 2.6rem ;
+  }
+}
+@media (width < 445px) {
+  .form-contenido h2 {
+    font-size: 2.4rem ;
+  }
+}
+@media (width < 416px) {
+  .form-contenido h2 {
+    font-size: 2.3rem ;
+  }
+}
+@media (width < 400px) {
+  .form-contenido h2 {
+    font-size: 2.2rem ;
+  }
+}
+@media (width < 486px) {
+  .form-contenido h2 {
+    font-size: 2.1rem ;
   }
 }

@@ -5,8 +5,8 @@
   z-index: 100;
   background: var(--cor-1);
   background-color: rgba(0, 0, 0, 0.3);
-  -webkit-backdrop-filter: blur(40px);
-  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
   box-shadow: 0 0px 30px rgba(0, 0, 0, 0.8);
   border-bottom: var(--color-secondary-software) solid 1px;
 }

@@ -1,4 +1,4 @@
-.hero-bg {
+2.hero-bg {
   padding-top: 100px;
 }
 .hero {
@@ -128,7 +128,7 @@
     padding-bottom: 20px;
     text-align: center;
   }
-  .box{
+  .isometrico{
     object-fit: contain;
     animation: flutuar 3s ease-in-out infinite;
     margin-left: 30px;
